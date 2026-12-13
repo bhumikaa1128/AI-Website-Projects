@@ -1,8 +1,0 @@
-{
-  "name": "Pipzy — Little Twists, Lovely Gifts",
-  "description": "AI-powered handmade pipe-cleaner flowers, bouquets, keychains, mini toys, and personalised gift hampers crafted in Nagpur, India.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
