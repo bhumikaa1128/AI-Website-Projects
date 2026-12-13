@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+dev-dist/
+.vite/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+push-to-github.bat
+push-to-github.sh
