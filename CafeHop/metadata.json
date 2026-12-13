@@ -1,6 +1,0 @@
-{
-  "name": "CafeHop",
-  "description": "Discover. Explore. Repeat. Aesthetic café discovery across Nagpur and Indian cities.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
