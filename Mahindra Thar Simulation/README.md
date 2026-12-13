@@ -1,12 +1,20 @@
-# Mahindra Thar – Interactive Website Simulation
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-An interactive web project inspired by the Mahindra Thar, designed to provide users with a digital experience of exploring the vehicle.
+# Run and deploy your AI Studio app
 
-### Project Objective
-To create an engaging and interactive web experience based on the Mahindra Thar.
+This contains everything you need to run your app locally.
 
-### Technologies Used
-- Google AI Studio
-- Generative AI
-- Web Development
-- HTML, CSS and JavaScript (if used in the project)
+View your app in AI Studio: https://ai.studio/apps/1f6ad10a-f8d3-476b-a4d1-38f4a088a675
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

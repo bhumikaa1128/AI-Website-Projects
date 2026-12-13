@@ -1,0 +1,6 @@
+{
+  "name": "Mahindra Thar 3D Showroom & Simulator",
+  "description": "Interactive 3D virtual showroom, customizer, and off-road driving simulator for the Mahindra Thar 4x4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
